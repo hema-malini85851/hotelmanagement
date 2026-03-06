@@ -1,0 +1,45 @@
+Project Title : Hotel Management System (SQL Project)
+
+Project Description : This project is a database system designed to manage hotel operations such as customer bookings, room management, staff details, payments, and feedback.
+It is implemented using SQL with multiple tables and relationships.
+
+Database Tables:
+1.hotel
+2.hotel_rooms
+3.customer_management
+4.booking
+5.payment
+6.staff
+7.service
+8.feedback
+
+Features :
+-->Customer registration and management
+-->Room availability tracking
+-->Booking management
+-->Payment processing
+-->Staff management
+-->Customer feedback system
+
+Database Schema :
+One hotel can have many rooms
+One customer can make many bookings
+One booking can have a payment
+Customers can give feedback
+
+Technologies Used :
+SQL
+MySQL Workbench
+Excel (for sample data)
+
+Key SQL Concepts Used
+* Joins
+* Subqueries
+* Window Functions
+* Triggers
+* Group By & Aggregations
+* Constraints
+
+Author:
+Hema Malini.C
+
